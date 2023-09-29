@@ -1,41 +1,23 @@
-
 # AmForth
 
-AmForth is an easily extendible command interpreter for the Atmel
-AVR8 Atmega micro controller family and some variants of the
-TI MSP430. The RISC-V CPU (32bit) is currently beeing worked on.
-It has a turnkey feature for embedded use too.
+AmForth is an easily extendible command interpreter for the Atmel AVR8 Atmega micro controller family and some variants of the TI MSP430. The RISC-V CPU (32bit) is currently being worked on. It has a turnkey feature for embedded use too.
 
-AmForth is published under the GNU Public License v3 (GPL).
-A commercial use is possible but for traditional commercial
-uses there are commercial Forths --- amForth just is not one
-of them.
+AmForth is published under the GNU Public License v3 (GPL). A commercial use is possible but for traditional commercial uses there are commercial Froths --- AmForth just is not one of them.
 
-AmForth runs completely on the controller. It does not need additional
-hardware. It makes no restrictions for hardware extensions that can be
-connected to the controller. The default command prompt is in a serial
-terminal.
+AmForth runs completely on the controller. It does not need additional hardware. It makes no restrictions for hardware extensions that can be connected to the controller. The default command prompt is in a serial terminal.
 
-The command language is `Forth <http://www.forth.org/tutorials.html>`_.
-AmForth implements an almost compatible `Forth 2012
-<http://forth-standard.org/standard/words/>`_ indirect
-threading 16bit Forth.
+The command language is [Forth](http://www.forth.org/tutorials.html). AmForth implements an almost compatible [Forth 2012](http://forth-standard.org/standard/words/) indirect threading 16bit Forth.
 
-AmForth for the AVR8 needs 8 to 12 KB Flash memory, 80 bytes EEPROM, and 200 bytes
-RAM for the core system. A similar code for the MSP430 fits into 8KB flash. The MSP430
-info flash is used for similar purposes as the EEPROM for the AVR8 platform.
+AmForth for the AVR8 needs 8 to 12 KB Flash memory, 80 bytes EEPROM, and 200 bytes RAM for the core system. A similar code for the MSP430 fits into 8KB flash. The MSP430 info flash is used for similar purposes as the EEPROM for the AVR8 platform.
 
-The 32-bit variants for  :ref:`ARM` and :ref:`RISC-V` are experimental. They
-share most of the high-level code with the 16-bit variants.
+The 32-bit variants for ARM and RISC-V are experimental. They share most of the high-level code with the 16-bit variants.
 
 ## Work In Progress
 
-Here you'll find things that are not yet released but will be part of the next release.
-See the code section at Sourceforge to get the
-`most recent sources <http://sourceforge.net/p/amforth/code/HEAD/tree/trunk/>`__
+Here you'll find things that are not yet released but will be part of the next release. See the code section at Sourceforge to get the [most recent sources](http://sourceforge.net/p/amforth/code/HEAD/tree/trunk/).
 
 * added tools/partdescription files
-* Early release of a new test subdirectory. Only one targetboard so
+* Early release of a new test sub-directory. Only one targetboard so
   far. See test/Howto.txt
 * small documentation patch provided by Carsten Strotmann. Also a few
   "delete-trailing-whitespace" changes.
